@@ -36,9 +36,9 @@ def _module_impl(bzlmod = False):
     http_archive(
         name = "ioq3",
         build_file = "@//:ioq3.BUILD",
-        sha256 = "2076cbb26b8d5590ca4a4df49d5c0d6b998b44d74f84c04388d1a2365e57ef6e",
-        strip_prefix = "ioq3-c127ee93d822ca36bee08a71f71f79f157585ce7",
-        urls = ["https://github.com/ioquake/ioq3/archive/c127ee93d822ca36bee08a71f71f79f157585ce7.zip"],
+        sha256 = "a7cd15349a8ccbac5bb3896a6aa95bc3fcb2a73607a0915a6d2532ec07ee92e2",
+        strip_prefix = "ioq3-2d48133c8a254b109f8170e39c84ac621741e31a",
+        urls = ["https://github.com/ioquake/ioq3/archive/2d48133c8a254b109f8170e39c84ac621741e31a.zip"],
     )
     baseq3_repo(
         name = "baseq3_full",
